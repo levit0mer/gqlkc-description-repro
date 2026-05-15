@@ -1,0 +1,41 @@
+"""Represents a single booking in the itinerary."""
+type Booking {
+  """Unique identifier for this booking."""
+  id: PlatformID!
+
+  """Human-readable confirmation code shown to the traveler."""
+  confirmationCode: String!
+
+  """Full name of the primary guest on the booking."""
+  guestName: String!
+
+  """Check-in date for the property."""
+  checkIn: DateTime!
+
+  """Check-out date for the property."""
+  checkOut: DateTime!
+
+  """Total price of the booking including taxes and fees."""
+  totalPrice: Money!
+
+  """Current status of the booking."""
+  status: BookingStatus!
+
+  """Payments associated with this booking."""
+  payments: [Payment!]!
+}
+
+"""Lifecycle status of a booking."""
+enum BookingStatus {
+  """Booking is confirmed and active."""
+  CONFIRMED
+
+  """Booking has been cancelled by the traveler or provider."""
+  CANCELLED
+
+  """Booking is completed (past check-out date)."""
+  COMPLETED
+
+  """Booking is pending confirmation from the property."""
+  PENDING
+}

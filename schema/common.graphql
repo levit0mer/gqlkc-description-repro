@@ -1,0 +1,23 @@
+"""ISO 8601 date-time string."""
+scalar DateTime
+
+"""Monetary amount with currency code (e.g. '149.99 USD')."""
+scalar Money
+
+"""Opaque identifier used across the playmobility platform."""
+scalar PlatformID
+
+"""Status of a payment transaction."""
+enum PaymentStatus {
+  """Payment was processed and funds captured successfully."""
+  CAPTURED
+
+  """Payment authorization is pending 3D Secure or PSP confirmation."""
+  PENDING
+
+  """Payment was declined by the issuer."""
+  DECLINED
+
+  """Payment was refunded (fully or partially)."""
+  REFUNDED
+}
