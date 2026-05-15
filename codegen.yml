@@ -1,9 +1,11 @@
 schema:
   - schema/common.graphql
   - schema/booking.graphql
+  - schema/payment.graphql
 generates:
   generated/Schema.kt:
     plugins:
       - '@expediagroup/graphql-kotlin-codegen':
           packageName: com.playmobility.api.generated
           unionGeneration: ANNOTATION_CLASS
+      - './codegen-plugins/playmobility-naming.cjs'
