@@ -1,0 +1,9 @@
+schema:
+  - schema/common.graphql
+  - schema/booking.graphql
+generates:
+  generated/Schema.kt:
+    plugins:
+      - '@expediagroup/graphql-kotlin-codegen':
+          packageName: com.playmobility.api.generated
+          unionGeneration: ANNOTATION_CLASS
