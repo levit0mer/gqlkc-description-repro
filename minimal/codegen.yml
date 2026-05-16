@@ -1,0 +1,7 @@
+schema:
+  - schema.graphql
+generates:
+  generated/MinimalRepro.kt:
+    plugins:
+      - '@expediagroup/graphql-kotlin-codegen':
+          packageName: com.playmobility.api.generated

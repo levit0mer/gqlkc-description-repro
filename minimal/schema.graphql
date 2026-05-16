@@ -1,0 +1,10 @@
+type MinimalRepro {
+  """3D Secure verification status returned by the PSP."""
+  threeDsStatus: String
+
+  """(Deprecated) Use paymentVerification instead."""
+  legacyVerification: String
+
+  """`booking.id` of the parent itinerary."""
+  bookingRef: String!
+}
