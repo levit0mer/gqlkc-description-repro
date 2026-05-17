@@ -4,3 +4,4 @@ generated/Schema.kt
 *.tgz
 .env
 .DS_Store
+package-lock.json
